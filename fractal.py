@@ -1,6 +1,6 @@
 def draw_pattern(n):
     if n <= 1:
-        print("*")
+        print("*") #print a star
         return
     print("*" * n)
     draw_pattern(n - 1)
