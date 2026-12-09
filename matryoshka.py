@@ -1,8 +1,8 @@
 def open_doll(doll):
-    if doll["inner_doll"] is None:
-        print(doll["size"])
+    if doll["inner_doll"] is None: #no inner doll
+        print(doll["size"]) #print the current doll's size
     else:
-        open_doll(doll["inner_doll"])
+        open_doll(doll["inner_doll"]) #otherwise open the inner doll
 
 
 doll_one = {
